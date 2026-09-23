@@ -61,7 +61,7 @@
         <p>If "cover.jpg" or "cover.jpeg" or "cover.png" exists, the image file is used as the cover image of the ePub file to be made.</p>
         <br />
         <p>If a line in each text file ends ".jpg" or ".jpeg" or ".png", the text of the line is considered as the specification of the image file and converted to the HTML img tag.</p>
-        <p>For example, "episode1image1.png" is converted to "&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; /&gt;".</p>
+        <p>For example, "episode1image1.png" is converted to "&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; alt=&quot;&quot; /&gt;".</p>
         <br />
         <p>If a line in each text file is "Kanji(HiraganaOrKatakana)", it is converted to the HTML ruby tag.</p>
         <p>For example, "漢字(ひらがなかカタカナ)" is converted to "&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;".</p>
@@ -110,7 +110,7 @@
         <p>　「cover.jpg」ファイルか「cover.jpeg」ファイルか「cover.png」ファイルを電子書籍(ePub)の表紙画像にします。</p>
         <br />
         <p>　.txtファイル内の、ある行が「.jpg」か「.jpeg」か「.png」で終わる場合は、画像ファイル名の指定とみなして、HTMLのimgタグに置換します。</p>
-        <p>　例えば、ある行が「episode1image1.png」の場合は、「&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; /&gt;」に置換します。</p>
+        <p>　例えば、ある行が「episode1image1.png」の場合は、「&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; alt=&quot;&quot; /&gt;」に置換します。</p>
         <br />
         <p>　「漢字(ひらがなかカタカナ)」を「&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;」に置換します。</p>
         <br />
@@ -1264,7 +1264,7 @@ $("makeEPub").onclick = async () => {
             //If the readed line ends ".jpg" or "jpeg" or ".png",
             if (line.match(/^.+\.jpe?g$|^.+\.png$/gi) != null) {
                 //the readed line is converted to HTML img tag.
-                indexXhtmlArray.push('        <img id="' + escapeHtml(line.replace(/\.jpe?g$|\.png$/gi, "")) + '" src="' + escapeHtml(line) + '" />');
+                indexXhtmlArray.push('        <img id="' + escapeHtml(line.replace(/\.jpe?g$|\.png$/gi, "")) + '" src="' + escapeHtml(line) + '" alt="" />');
             //If the readed line is empty,
             } else if (line == "") {
                 //<p>　</p> is outputted.
