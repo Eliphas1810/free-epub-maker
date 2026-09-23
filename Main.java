@@ -366,7 +366,7 @@ public class Main {
                                 //読み込んだ行が.jpgか.pngで終わる場合
                                 if (line.matches("^.+\\.[jJ][pP][eE]?[gG]$|^.+\\.[pP][nN][gG]$")) {
                                     //imgタグに置換
-                                    printWriter.print("        <img id=\"" + escapeHtml(line.replaceFirst("\\.[jJ][pP][eE]?[gG]$|\\.[pP][nN][gG]$", "")) + "\" src=\"" + escapeHtml(line) + "\" />\n");
+                                    printWriter.print("        <img id=\"" + escapeHtml(line.replaceFirst("\\.[jJ][pP][eE]?[gG]$|\\.[pP][nN][gG]$", "")) + "\" src=\"" + escapeHtml(line) + "\" alt=\"\" />\n");
                                  //読み込んだ行が空行の場合
                                  } else if (line.isEmpty()) {
                                      //<p>全角空白</p>を出力

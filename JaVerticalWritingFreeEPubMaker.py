@@ -291,7 +291,7 @@ def make_epub():
                         # 読み込んだ行が.jpgか.pngで終わる場合
                         if re.match("^.+\\.[jJ][pP][eE]?[gG]$|^.+\\.[pP][nN][gG]$", text):
                             # imgタグに置換
-                            file.write('        <img id="' + escape_html(re.sub("\\.[jJ][pP][eE]?[gG]$|\\.[pP][nN][gG]$", "", text)) + '" src="' + escape_html(text) + '" />\n')
+                            file.write('        <img id="' + escape_html(re.sub("\\.[jJ][pP][eE]?[gG]$|\\.[pP][nN][gG]$", "", text)) + '" src="' + escape_html(text) + '" alt="" />\n')
                         # 読み込んだ行が空行の場合
                         elif text == "":
                             # <p>全角空白</p>を出力
