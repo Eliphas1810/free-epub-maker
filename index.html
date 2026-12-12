@@ -42,46 +42,46 @@
         <p>From selected one or more text files( and image files), this application makes ePub file.</p>
         <p>This application supports .txt, .jpeg or .jpg and .png.</p>
         <br />
-        <p>By the name inputted in the "Book Title", this application make the .epub file.</p>
+        <p>By the name inputted in the &quot;Book Title&quot;, this application make the .epub file.</p>
         <br />
         <p>One or more numeric characters and a space character of the head of each text file name are deleted, and the name without the filename extension is used as a title of a episode.</p>
-        <p>For example, the "Episode 1" of "0001 Episode 1.txt" is used as a title of a episode.</p>
+        <p>For example, the &quot;Episode 1&quot; of &quot;0001 Episode 1.txt&quot; is used as a title of a episode.</p>
         <br />
         <p>This application sorts text files in alphabetical order of the text file name.</p>
-        <p>So, like, for example, "0001 Episode1.txt" and "0002 Episode2.txt" and so on, by the rule, "TheEpisodeNumber TheTitleOfTheEpisode.txt", each text file name must be named.</p>
+        <p>So, like, for example, &quot;0001 Episode1.txt&quot; and &quot;0002 Episode2.txt&quot; and so on, by the rule, &quot;TheEpisodeNumber TheTitleOfTheEpisode.txt&quot;, each text file name must be named.</p>
         <br />
         <p>The character code of each text file must be UTF-8.</p>
         <br />
-        <p>Each image file name is used as the "id" attribute value of XHTML tag.</p>
+        <p>Each image file name is used as the &quot;id&quot; attribute value of XHTML tag.</p>
         <p>So, character types of each image file name must be alphabetic characters and numeric characters and the hyphen(-) and the underscore(_).</p>
         <p>And, the character type of the first character of each image file name must be a alphabetic character.</p>
         <br />
         <p>Vertically long image files are recommended.</p>
         <br />
-        <p>If "cover.jpg" or "cover.jpeg" or "cover.png" exists, the image file is used as the cover image of the ePub file to be made.</p>
+        <p>If &quot;cover.jpg&quot; or &quot;cover.jpeg&quot; or &quot;cover.png&quot; exists, the image file is used as the cover image of the ePub file to be made.</p>
         <br />
-        <p>If a line in each text file ends ".jpg" or ".jpeg" or ".png", the text of the line is considered as the specification of the image file and converted to the HTML img tag.</p>
-        <p>For example, "episode1image1.png" is converted to "&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; alt=&quot;&quot; /&gt;".</p>
+        <p>If a line in each text file ends &quot;.jpg&quot; or &quot;.jpeg&quot; or &quot;.png&quot;, the text of the line is considered as the specification of the image file and converted to the HTML img tag.</p>
+        <p>For example, &quot;episode1image1.png&quot; is converted to &quot;&lt;img id=&quot;episode1image1&quot; src=&quot;episode1image1.png&quot; alt=&quot;&quot; /&gt;&quot;.</p>
         <br />
-        <p>If a line in each text file is "Kanji(HiraganaOrKatakana)", it is converted to the HTML ruby tag.</p>
-        <p>For example, "漢字(ひらがなかカタカナ)" is converted to "&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;".</p>
+        <p>If a line in each text file is &quot;Kanji(HiraganaOrKatakana)&quot;, it is converted to the HTML ruby tag.</p>
+        <p>For example, &quot;漢字(ひらがなかカタカナ)&quot; is converted to &quot;&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;&quot;.</p>
         <br />
-        <p>If a line in each text file is "｜Text《Ruby》", it is converted to the HTML ruby tag.</p>
-        <p>The "｜" of the above is the Full-width Vertical Line.</p>
-        <p>For example, "｜Text《Ruby》" is converted to "&lt;ruby&gt;Text&lt;rt&gt;Ruby&lt;/rt&gt;&lt;/ruby&gt;".</p>
+        <p>If a line in each text file is &quot;｜Text《Ruby》&quot;, it is converted to the HTML ruby tag.</p>
+        <p>The &quot;｜&quot; of the above is the Full-width Vertical Line.</p>
+        <p>For example, &quot;｜Text《Ruby》&quot; is converted to &quot;&lt;ruby&gt;Text&lt;rt&gt;Ruby&lt;/rt&gt;&lt;/ruby&gt;&quot;.</p>
         <br />
-        <p>If a line in each text file is "Kanji《HiraganaOrKatakana》", it is converted to the HTML ruby tag.</p>
-        <p>For example, "漢字《ひらがなかカタカナ》" is converted to "&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;".</p>
+        <p>If a line in each text file is &quot;Kanji《HiraganaOrKatakana》&quot;, it is converted to the HTML ruby tag.</p>
+        <p>For example, &quot;漢字《ひらがなかカタカナ》&quot; is converted to &quot;&lt;ruby&gt;漢字&lt;rt&gt;ひらがなかカタカナ&lt;/rt&gt;&lt;/ruby&gt;&quot;.</p>
         <br />
-        <p>A empty line in each text file is converted to "&lt;p&gt;　&lt;/p&gt;".</p>
-        <p>The "　" of the above is the Full-width Space Character.</p>
+        <p>A empty line in each text file is converted to &quot;&lt;p&gt;　&lt;/p&gt;&quot;.</p>
+        <p>The &quot;　&quot; of the above is the Full-width Space Character.</p>
         <br />
         <p>In each runtime, a new version 4 UUID is generated.</p>
-        <p>The name inputted in "Author" is used as the author and the publisher of the ePub.</p>
-        <p>The date and time of the runtime is used as the "date and time of publication" and the "last modified date and time" of ePub.</p>
+        <p>The name inputted in &quot;Author&quot; is used as the author and the publisher of the ePub.</p>
+        <p>The date and time of the runtime is used as the &quot;date and time of publication&quot; and the &quot;last modified date and time&quot; of ePub.</p>
         <p></p>
-        <p>At 3/13/2021, if text and the image of "height: 100%;" are mixed, the "Kindle" on "FireHD8Plus" did not show the image.</p>
-        <p>So, this application set "height: 90%;" to HTML img tags.</p>
+        <p>At 3/13/2021, if text and the image of &quot;height: 100%;&quot; are mixed, the &quot;Kindle&quot; on &quot;FireHD8Plus&quot; did not show the image.</p>
+        <p>So, this application set &quot;height: 90%;&quot; to HTML img tags.</p>
         <br />
         <p>This application does not run on some server.</p>
         <p>The browser on your computer or smartphone or some device runs this application.</p>
