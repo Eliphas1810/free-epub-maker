@@ -91,7 +91,7 @@ def recompress_epub():
         if len(glob.glob(os.path.join(in_dir, "**/*.opf"), recursive=True)) == 0:
             message_string_var.set(".opfファイルが無いです。.opfファイルは電子書籍(ePub)に不可欠な設定ファイルです。")
             return
-        if len(glob.glob(os.path.join(in_dir, "**/*.xhtml"), recursive=True)) == 0:
+        if len(glob.glob(os.path.join(in_dir, "**/*.xhtml"), recursive=True)) == 0 and len(glob.glob(os.path.join(in_dir, "**/*.xht"), recursive=True)) == 0 and len(glob.glob(os.path.join(in_dir, "**/*.html"), recursive=True)) == 0 and len(glob.glob(os.path.join(in_dir, "**/*.htm"), recursive=True)) == 0:
             message_string_var.set("XHTMLファイルが無いです。XHTMLファイルは電子書籍(ePub)に不可欠な内容のファイルです。")
             return
 
